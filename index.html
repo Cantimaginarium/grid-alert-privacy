@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grid Alert Privacy Policy | DaRu Labs</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f7f7f8;
+      --card: #ffffff;
+      --text: #17171b;
+      --muted: #5c5c66;
+      --accent: #b00020;
+      --rule: #e2e2e7;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111114;
+        --card: #1a1a1f;
+        --text: #ececf0;
+        --muted: #a9a9b4;
+        --accent: #ff4d67;
+        --rule: #303039;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    }
+    main {
+      max-width: 820px;
+      margin: 32px auto;
+      padding: 0 20px 48px;
+    }
+    article {
+      background: var(--card);
+      border: 1px solid var(--rule);
+      border-radius: 16px;
+      padding: clamp(22px, 5vw, 44px);
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+    h1 { font-size: clamp(1.7rem, 4vw, 2.2rem); line-height: 1.2; margin: 0; }
+    h2 { font-size: 1.3rem; line-height: 1.3; margin: 2.2rem 0 .6rem; }
+    h3 { font-size: 1.05rem; margin: 1.5rem 0 .35rem; }
+    p, li { color: var(--text); }
+    .meta, .note { color: var(--muted); }
+    .meta { margin: 0 0 18px; }
+    .lang { color: var(--accent); font-weight: 600; }
+    a { color: var(--accent); }
+    nav {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin: 10px 0 20px;
+    }
+    .summary {
+      border-left: 4px solid var(--accent);
+      padding: 10px 16px;
+      background: color-mix(in srgb, var(--accent) 8%, transparent);
+      border-radius: 0 8px 8px 0;
+    }
+    hr { border: 0; border-top: 1px solid var(--rule); margin: 3rem 0 2rem; }
+    ul { padding-left: 1.35rem; }
+    li { margin: .35rem 0; }
+    code { font-size: .92em; overflow-wrap: anywhere; }
+    footer { margin-top: 2rem; color: var(--muted); font-size: .9rem; }
+    :target { scroll-margin-top: 24px; }
+  </style>
+</head>
+<body>
+<main>
+<article>
+  <header>
+    <h1>Grid Alert Privacy Policy</h1>
+    <span class="lang">DaRu Labs</span>
+  </header>
+  <p class="meta">Effective date: 22 December 2026 &middot; Applies to the Grid Alert Android app (package <code>com.darulabs.gridalert</code>).</p>
+  <nav aria-label="Language">
+    <a href="#english">English</a>
+    <a href="#nederlands" lang="nl">Nederlands</a>
+  </nav>
+
+  <section id="english" lang="en">
+    <div class="summary">
+      <strong>In short:</strong> Grid Alert is an offline-first session reminder app by DaRu Labs.
+      We do not collect personal data, we do not require an account, and there are no ads,
+      analytics or tracking SDKs. Your alerts and settings stay on your device.
+    </div>
+
+    <h2>1. Who we are</h2>
+    <p>Grid Alert is an independent Android app provided by DaRu Labs (&ldquo;DaRu Labs&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;).
+      This policy explains what the app does with information when you use it.</p>
+
+    <h2>2. Data stored on your device</h2>
+    <p>To work as a reminder app, Grid Alert stores the following locally on your device:</p>
+    <ul>
+      <li>the sessions you choose to arm, their alert lead times, and alert/event history used for alert health checks;</li>
+      <li>preferences such as default lead time, theme, language, silent hours, past-session display, and dismissed setup hints;</li>
+      <li>a cached copy of the public race calendar (the app also ships a bundled copy for first launch and offline use);</li>
+      <li>a small local diagnostic log (at most 20 entries retained for up to 7 days) used to show errors if something goes wrong.</li>
+    </ul>
+    <p>This information is not uploaded to DaRu Labs. Alerts and notifications are generated locally on your device;
+      Grid Alert does not use a push-notification service or a developer-operated backend.</p>
+    <p>You can remove local data by clearing Grid Alert&rsquo;s storage in Android settings or uninstalling the app.</p>
+
+    <h2>3. Network requests</h2>
+    <p>The app downloads the public calendar and its detached signature over HTTPS when it refreshes the schedule:</p>
+    <ul>
+      <li><code>https://cantimaginarium.github.io/gac/calendar.json</code></li>
+      <li><code>https://cantimaginarium.github.io/gac/calendar.sig</code></li>
+    </ul>
+    <p>These requests do not include an account ID, advertising ID or other personal identifier. The request includes a
+      standard technical User-Agent containing the app name and version. Like any internet request, GitHub (which hosts
+      these static files through GitHub Pages) may process standard technical information such as IP address, request
+      time and User-Agent to deliver the files and protect the service. We do not receive, combine or use this
+      information to identify or profile you. GitHub&rsquo;s handling of information is governed by the
+      <a href="https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement">GitHub Privacy Statement</a>.</p>
+
+    <h2>4. Permissions and system settings</h2>
+    <p>Grid Alert requests only what it needs for local reminders:</p>
+    <ul>
+      <li><strong>Internet and network state</strong> &mdash; download the public calendar and signature;</li>
+      <li><strong>Notifications</strong> &mdash; show session alerts and optional test notifications;</li>
+      <li><strong>Exact alarms</strong> &mdash; schedule alerts at the selected lead time;</li>
+      <li><strong>Run after restart</strong> &mdash; re-arm your alerts after a reboot or system time change;</li>
+      <li><strong>Vibration</strong> &mdash; vibrate for alerts when enabled.</li>
+    </ul>
+    <p>The app checks whether Android battery optimization is restricting it. Its battery row opens Android&rsquo;s general
+      battery-optimization list so you can choose whether to change that setting; it does not request a direct
+      battery-exemption permission. The app does not request location, contacts, camera, microphone or storage permissions.</p>
+
+    <h2>5. Backups</h2>
+    <p><strong>Manual export:</strong> Settings &rarr; Data lets you export a backup JSON file using Android&rsquo;s system file
+      picker. The backup contains your alert settings, preferences and cached schedule. It does not contain the local
+      diagnostic log. The app never sends this file to DaRu Labs; it is saved only where you choose, and you control and
+      can delete that file.</p>
+    <p><strong>Android system backup:</strong> If you have Android&rsquo;s device backup enabled, Android may back up app data
+      according to your device settings and Google&rsquo;s terms. That backup is performed by Android, not by DaRu Labs,
+      and we do not receive it.</p>
+
+    <h2>6. Sharing, retention and deletion</h2>
+    <p>We do not sell, rent, trade or share personal data. We have no accounts or server-side database, so there is no
+      server-side data to retain or delete. Local app data remains on your device until you clear the app&rsquo;s storage
+      or uninstall it. Exported backup files remain wherever you save them until you delete them.</p>
+
+    <h2>7. External links</h2>
+    <p>The app can open external pages in your browser, including Wikipedia pages when you tap a circuit outline in the
+      widget and this privacy policy. Those pages are operated by third parties and governed by their own privacy
+      policies; opening them may disclose standard request information (such as your IP address and browser details) to
+      that third party.</p>
+
+    <h2>8. Children</h2>
+    <p>Grid Alert is not directed to children under 13. We do not knowingly collect personal information from children.
+      If you believe a child has sent us personal information, please contact us so we can address it.</p>
+
+    <h2>9. Changes to this policy</h2>
+    <p>We may update this policy as the app evolves. We will change the effective date above and publish the revised
+      policy at this page. Material changes will also be reflected in the app or its store listing where appropriate.</p>
+
+    <h2>10. Contact</h2>
+    <p>Questions or requests about privacy can be sent by opening an issue at
+      <a href="https://github.com/Cantimaginarium/grid-alert-privacy/issues">github.com/Cantimaginarium/grid-alert-privacy/issues</a>.
+      GitHub issues are public, so please do not include sensitive personal information. If you contact us, we receive
+      the content of your message and your GitHub username, and we use it only to respond.</p>
+  </section>
+
+  <hr>
+
+  <section id="nederlands" lang="nl">
+    <h1>Privacybeleid Grid Alert</h1>
+    <p class="meta">Ingangsdatum: 22 december 2026 &middot; Geldt voor de Android-app Grid Alert (pakket <code>com.darulabs.gridalert</code>).</p>
+    <div class="summary">
+      <strong>Kort gezegd:</strong> Grid Alert is een offline-first sessieherinneringsapp van DaRu Labs.
+      We verzamelen geen persoonsgegevens, er is geen account nodig en er zijn geen advertenties, analytics of
+      tracking-SDK&rsquo;s. Je meldingen en instellingen blijven op je apparaat.
+    </div>
+
+    <h2>1. Wie we zijn</h2>
+    <p>Grid Alert is een onafhankelijke Android-app van DaRu Labs (&ldquo;DaRu Labs&rdquo;, &ldquo;wij&rdquo;, &ldquo;ons&rdquo;).
+      Dit beleid legt uit wat de app doet met informatie wanneer je hem gebruikt.</p>
+
+    <h2>2. Gegevens opgeslagen op je apparaat</h2>
+    <p>Om als herinneringsapp te werken, slaat Grid Alert lokaal op je apparaat het volgende op:</p>
+    <ul>
+      <li>de sessies waarvoor je een melding inschakelt, de ingestelde voorlooptijd en de meldingsgeschiedenis die nodig is voor gezondheidscontroles;</li>
+      <li>voorkeuren zoals standaard voorlooptijd, thema, taal, stille uren, weergave van eerdere sessies en weggeklikte installatiehints;</li>
+      <li>een cache van de openbare racekalender (de app bevat ook een meegeleverde kopie voor de eerste start en offline gebruik);</li>
+      <li>een klein lokaal diagnoselogboek (maximaal 20 regels, maximaal 7 dagen bewaard) om fouten te tonen als er iets misgaat.</li>
+    </ul>
+    <p>Deze gegevens worden niet naar DaRu Labs ge&uuml;pload. Meldingen worden lokaal op je apparaat gemaakt;
+      Grid Alert gebruikt geen push-notificatiedienst of backend van de ontwikkelaar.</p>
+    <p>Je kunt lokale gegevens verwijderen door de opslag van Grid Alert in de Android-instellingen te wissen of de app te verwijderen.</p>
+
+    <h2>3. Netwerkverzoeken</h2>
+    <p>De app downloadt de openbare kalender en de bijbehorende losse handtekening via HTTPS wanneer het schema wordt vernieuwd:</p>
+    <ul>
+      <li><code>https://cantimaginarium.github.io/gac/calendar.json</code></li>
+      <li><code>https://cantimaginarium.github.io/gac/calendar.sig</code></li>
+    </ul>
+    <p>Deze verzoeken bevatten geen account-ID, advertentie-ID of andere persoonlijke identificatie. Het verzoek bevat een
+      technische User-Agent met de appnaam en -versie. Zoals bij elk internetverzoek kan GitHub (dat deze statische bestanden
+      via GitHub Pages host) standaard technische informatie verwerken, zoals IP-adres, tijdstip van het verzoek en
+      User-Agent, om de bestanden te leveren en de dienst te beveiligen. Wij ontvangen deze informatie niet, combineren
+      die niet en gebruiken die niet om je te identificeren of profileren. De omgang met informatie door GitHub valt onder de
+      <a href="https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement">GitHub-privacyverklaring</a>.</p>
+
+    <h2>4. Machtigingen en systeeminstellingen</h2>
+    <p>Grid Alert vraagt alleen wat nodig is voor lokale herinneringen:</p>
+    <ul>
+      <li><strong>Internet en netwerkstatus</strong> &mdash; de openbare kalender en handtekening downloaden;</li>
+      <li><strong>Meldingen</strong> &mdash; sessiemeldingen en optionele testmeldingen tonen;</li>
+      <li><strong>Exacte alarmen</strong> &mdash; meldingen plannen op de gekozen voorlooptijd;</li>
+      <li><strong>Uitvoeren na herstart</strong> &mdash; je meldingen opnieuw instellen na een herstart of wijziging van de systeemtijd;</li>
+      <li><strong>Trillen</strong> &mdash; trillen bij meldingen wanneer dit is ingeschakeld.</li>
+    </ul>
+    <p>De app controleert of Android-batterijoptimalisatie de app beperkt. De batterijrij opent de algemene lijst voor
+      batterijoptimalisatie van Android, zodat je zelf kunt kiezen of je die instelling wijzigt; de app vraagt geen
+      directe vrijstelling voor batterijgebruik aan. De app vraagt geen locatie-, contacten-, camera-, microfoon- of opslagmachtigingen.</p>
+
+    <h2>5. Back-ups</h2>
+    <p><strong>Handmatige export:</strong> via Instellingen &rarr; Gegevens kun je een back-upbestand (JSON) exporteren met de
+      bestandskiezer van Android. De back-up bevat je meldingsinstellingen, voorkeuren en de gecachete kalender. Het lokale
+      diagnoselogboek zit er niet in. De app stuurt dit bestand nooit naar DaRu Labs; het wordt alleen opgeslagen waar jij
+      dat kiest, en jij beheert en kunt dat bestand verwijderen.</p>
+    <p><strong>Systeem back-up van Android:</strong> als je de back-upfunctie van Android hebt ingeschakeld, kan Android
+      appgegevens back-uppen volgens je apparaatinstellingen en de voorwaarden van Google. Die back-up wordt uitgevoerd
+      door Android, niet door DaRu Labs, en wij ontvangen die niet.</p>
+
+    <h2>6. Delen, bewaring en verwijdering</h2>
+    <p>Wij verkopen, verhuren, verhandelen of delen geen persoonsgegevens. We hebben geen accounts of serverdatabase, dus
+      er zijn geen servergegevens om te bewaren of verwijderen. Lokale appgegevens blijven op je apparaat tot je de opslag
+      van de app wist of de app verwijdert. Ge&euml;xporteerde back-upbestanden blijven staan waar je ze opslaat tot je ze verwijdert.</p>
+
+    <h2>7. Externe links</h2>
+    <p>De app kan externe pagina&rsquo;s in je browser openen, waaronder Wikipedia-pagina&rsquo;s wanneer je op een circuitlijn in de
+      widget tikt en dit privacybeleid. Die pagina&rsquo;s worden beheerd door derden en vallen onder hun eigen privacybeleid;
+      het openen kan standaard verzoekinformatie (zoals je IP-adres en browsergegevens) aan die derde bekendmaken.</p>
+
+    <h2>8. Kinderen</h2>
+    <p>Grid Alert is niet gericht op kinderen onder de 13 jaar. We verzamelen niet bewust persoonsgegevens van kinderen.
+      Als je denkt dat een kind ons persoonsgegevens heeft gestuurd, neem dan contact op zodat we dit kunnen behandelen.</p>
+
+    <h2>9. Wijzigingen in dit beleid</h2>
+    <p>We kunnen dit beleid bijwerken wanneer de app verandert. We passen de ingangsdatum hierboven aan en publiceren het
+      herziene beleid op deze pagina. Belangrijke wijzigingen worden waar passend ook in de app of de storevermelding verwerkt.</p>
+
+    <h2>10. Contact</h2>
+    <p>Vragen of verzoeken over privacy kun je sturen door een issue te openen op
+      <a href="https://github.com/Cantimaginarium/grid-alert-privacy/issues">github.com/Cantimaginarium/grid-alert-privacy/issues</a>.
+      GitHub-issues zijn openbaar; zet er geen gevoelige persoonsgegevens in. Als je contact opneemt, ontvangen wij de inhoud
+      van je bericht en je GitHub-gebruikersnaam, en gebruiken we die alleen om te reageren.</p>
+  </section>
+  <footer>
+    <p>Grid Alert &middot; DaRu Labs &middot; <a href="#english">English</a> &middot; <a href="#nederlands" lang="nl">Nederlands</a></p>
+  </footer>
+</article>
+</main>
+</body>
+</html>
